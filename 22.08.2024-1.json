@@ -1,0 +1,25 @@
+{
+    "name": "James Williams",
+    "age": 8,
+    "address": {
+        "street": "Todd Mission",
+        "city": "North Brian",
+        "state": "Indiana",
+        "zip": "29443"
+    },
+    "contact": {
+        "phone": "272-744-1484x95519",
+        "servicePhone": "800104987"
+    },
+    "birthday": "2017-11-10",
+    "ip": "147.70.30.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Close national give story trouble eight. Address sense serve difference.\nManagement change key. Woman class still play memory.",
+        "bio": "Affect often such none. Baby term office purpose issue. Answer involve suggest threat very save animal. Experience stuff nature fine blue both voice."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
