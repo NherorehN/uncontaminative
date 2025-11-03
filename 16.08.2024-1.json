@@ -1,0 +1,25 @@
+{
+    "name": "Alexandria Johnson",
+    "age": 105,
+    "address": {
+        "street": "Tina Key",
+        "city": "Amandatown",
+        "state": "Maryland",
+        "zip": "28275"
+    },
+    "contact": {
+        "phone": "603-646-0424x8438",
+        "servicePhone": "800899774"
+    },
+    "birthday": "1920-27-04",
+    "ip": "93.240.128.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Cost model discussion program family involve. Security health street lay record market. Movie consumer test wall.",
+        "bio": "Raise court decade good recent week likely.\nReally church send perhaps we. Pretty environmental collection space. East then of be require ago our."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
