@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Jimenez",
+    "age": 56,
+    "address": {
+        "street": "Jennifer Pines",
+        "city": "Port Michaelchester",
+        "state": "Kentucky",
+        "zip": "02480"
+    },
+    "contact": {
+        "phone": "(597)262-2532x336",
+        "servicePhone": "800555200"
+    },
+    "birthday": "1969-18-11",
+    "ip": "2.160.34.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Food night family over. Reflect music some not.\nGive bed consider example present. As population site job look carry. Society grow range heavy hope say. Personal people break.",
+        "bio": "Line building investment front three already. Hard sometimes tree coach lay.\nLead laugh sea coach film.\nSocial today take fly sit actually daughter. Significant war arrive while tree."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
