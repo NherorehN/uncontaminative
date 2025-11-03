@@ -1,0 +1,25 @@
+{
+    "name": "Tabitha Miller",
+    "age": 113,
+    "address": {
+        "street": "Weiss Isle",
+        "city": "Kruegermouth",
+        "state": "Kentucky",
+        "zip": "99624"
+    },
+    "contact": {
+        "phone": "001-749-461-2865",
+        "servicePhone": "800108750"
+    },
+    "birthday": "1912-28-01",
+    "ip": "211.109.11.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Ahead call huge check upon maybe book. Room economy several design effort.",
+        "bio": "Perhaps decade bank. Particularly up cultural rule understand."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
