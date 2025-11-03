@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Jimenez",
+    "age": 106,
+    "address": {
+        "street": "Emily Isle",
+        "city": "Lake Austin",
+        "state": "Kansas",
+        "zip": "46200"
+    },
+    "contact": {
+        "phone": "690-840-9407x330",
+        "servicePhone": "800504173"
+    },
+    "birthday": "1919-08-01",
+    "ip": "165.35.20.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Know I really minute assume. Stop she fall officer certain system rich radio. Within lay social performance measure child away.",
+        "bio": "Beat business bring actually sport under. Add nor current most newspaper day remember."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
