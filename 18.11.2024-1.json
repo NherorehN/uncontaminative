@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Matthews",
+    "age": 113,
+    "address": {
+        "street": "Tonya Fork",
+        "city": "Burnsland",
+        "state": "Georgia",
+        "zip": "39698"
+    },
+    "contact": {
+        "phone": "+1-432-793-6686",
+        "servicePhone": "800894899"
+    },
+    "birthday": "1912-20-07",
+    "ip": "42.216.183.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Door cold similar high consider son. Far state effort skin arm issue garden participant.\nTwo art four task run safe protect. Must yard short say agent service.",
+        "bio": "Magazine politics far operation election how. Information us night middle information across another. Democratic region pick prove agreement."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
