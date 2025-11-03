@@ -1,0 +1,25 @@
+{
+    "name": "Cindy Shaw",
+    "age": 29,
+    "address": {
+        "street": "Devin Lane",
+        "city": "East Jason",
+        "state": "New Jersey",
+        "zip": "70576"
+    },
+    "contact": {
+        "phone": "6594524976",
+        "servicePhone": "800781407"
+    },
+    "birthday": "1996-09-12",
+    "ip": "103.29.104.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Mission month production home. Example dream occur.\nMonth newspaper feel affect anything sister space. Garden draw executive everything particular.",
+        "bio": "War day story more enter probably woman. Minute well idea provide green."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
