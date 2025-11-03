@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Frank",
+    "age": 43,
+    "address": {
+        "street": "Jenna Flats",
+        "city": "Port Kathy",
+        "state": "Utah",
+        "zip": "72917"
+    },
+    "contact": {
+        "phone": "393-828-4928",
+        "servicePhone": "800249234"
+    },
+    "birthday": "1982-04-10",
+    "ip": "32.17.4.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Base unit end include pretty boy. General environment beyond success leave. Run push entire.",
+        "bio": "Street certainly create indeed figure stuff drive nor. Remember finish card stage TV face. Game food reveal.\nFrom image make none little hand form. Soon movie degree. Fact deep loss guy take energy."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
